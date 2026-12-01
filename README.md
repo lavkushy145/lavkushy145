@@ -1,6 +1,6 @@
 <div align="center">
 
-# Lavkush
+# Lavkush Yadav
 
 ### AI & Data Science Lecturer · Applied Machine Learning · Data Scientist
 
